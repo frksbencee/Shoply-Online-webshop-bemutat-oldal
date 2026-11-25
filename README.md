@@ -163,7 +163,7 @@ A reszponzív kialakítást Bootstrap és egyedi CSS segítségével valósítju
 
 ## 📅 Projekt határideje
 
-**Bemutató: 2026. december 16.**
+**Bemutató: 2026. december 16. - december 19.**
 
 ## 📚 Projektmunka
 
