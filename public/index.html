@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoply | Online Store</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar">Ingyenes szállítás 50 000 Ft feletti rendelésnél.</div>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+    <div class="container">
+        <a class="navbar-brand logo" href="index.html">shoply<span>.</span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Főoldal</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">Termékek</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                Kosár <span id="cart-count">0</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6 hero-content">
+                <span class="eyebrow">Üdvözlünk a Shoply oldalán</span>
+                <h1>Találd meg a <span>kedvenceidet.</span></h1>
+                <p>Fedezd fel kínálatunkat, és találd meg azokat a termékeket, amelyek igazán illenek hozzád.</p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="products.html" class="btn-main">Termékek felfedezése</a>
+                    <a href="#categories" class="btn-ghost">Kategóriák</a>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="hero-visual">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000"
+                         alt="Modern üzlet" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="perks">
+    <div class="container">
+        <div class="row g-0">
+            <div class="col-md-4 perk">
+                <h3>Gyors szállítás</h3>
+                <p>A legtöbb rendelés 2–3 munkanapon belül megérkezik.</p>
+            </div>
+            <div class="col-md-4 perk">
+                <h3>Könnyű visszaküldés</h3>
+                <p>30 napon belül visszaküldheted, ha nem jó a méret.</p>
+            </div>
+            <div class="col-md-4 perk">
+                <h3>Biztonságos fizetés</h3>
+                <p>Bankkártyával vagy utánvéttel is fizethetsz.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container section-spacing" id="categories" style="padding-bottom: 20px;">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">Vásárlás kategóriák szerint</span>
+            <h2>Mit keresel ma?</h2>
+        </div>
+    </div>
+    <div class="row g-3 g-md-4">
+            <div class="col-6 col-lg-3">
+                <a class="category-tile" href="products.html?category=Nadrág">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=700" alt="Nadrág">
+                    <span class="category-label">Nadrág</span>
+                </a>
+            </div>
+            <div class="col-6 col-lg-3">
+                <a class="category-tile" href="products.html?category=Cipő">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700" alt="Cipő">
+                    <span class="category-label">Cipő</span>
+                </a>
+            </div>
+            <div class="col-6 col-lg-3">
+                <a class="category-tile" href="products.html?category=Kabát">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700" alt="Kabát">
+                    <span class="category-label">Kabát</span>
+                </a>
+            </div>
+            <div class="col-6 col-lg-3">
+                <a class="category-tile" href="products.html?category=Kiegészítő">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Kiegészítő">
+                    <span class="category-label">Kiegészítő</span>
+                </a>
+            </div>
+    </div>
+</section>
+
+<section class="container section-spacing">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">Válogatás neked</span>
+            <h2>Népszerű termékek</h2>
+        </div>
+        <a href="products.html" class="text-link">Összes termék</a>
+    </div>
+
+    <div class="row g-3 g-md-4" id="featured-products">
+        <div class="col-12"><div class="notice">Termékek betöltése...</div></div>
+    </div>
+</section>
+
+<section class="promo-section">
+    <div class="row g-0">
+        <div class="col-lg-6">
+            <img class="promo-image" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1000" alt="Shoply kollekció">
+        </div>
+        <div class="col-lg-6 d-flex align-items-center">
+            <div class="promo-content">
+                <span class="eyebrow" style="color: var(--accent);">Shoply collection</span>
+                <h2>Egyszerű választás.<br>Remek élmény.</h2>
+                <p>Ruhák, cipők és kiegészítők egy helyen. Szűrj kategória szerint, rendezd ár szerint, és tedd kosárba, ami tetszik.</p>
+                <a href="products.html" class="btn-light-main">Vásárlás most</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <a class="logo" href="index.html">shoply<span>.</span></a>
+                <p>Válogass kedvedre, és találd meg a kedvenceidet.</p>
+            </div>
+            <div class="col-6 col-md-3 offset-md-1">
+                <h4>Oldalak</h4>
+                <ul>
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="products.html">Termékek</a></li>
+                    <li><a href="cart.html">Kosár</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-3">
+                <h4>Kategóriák</h4>
+                <ul>
+                    <li><a href="products.html?category=Nadrág">Nadrág</a></li>
+                    <li><a href="products.html?category=Cipő">Cipő</a></li>
+                    <li><a href="products.html?category=Kabát">Kabát</a></li>
+                    <li><a href="products.html?category=Kiegészítő">Kiegészítő</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 Shoply. Iskolai projektmunka.</div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+</html>
