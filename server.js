@@ -51,7 +51,11 @@ const staticFiles = {
     "/public/img/saint-laurent-chelsea.jpg": {
         file: "img/saint-laurent-chelsea.jpg",
         contentType: "image/jpeg"
-    }
+    },
+        "/public/img/north-face-puffer.webp": {
+        file: "img/north-face-puffer.webp",
+        contentType: "image/webp"
+    },
 };
 
 function sendJson(response, status, data) {
