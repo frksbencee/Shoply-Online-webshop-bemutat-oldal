@@ -51,7 +51,9 @@ const staticFiles = {
     "/public/img/saint-laurent-chelsea.jpg": {
         file: "img/saint-laurent-chelsea.jpg",
         contentType: "image/jpeg"
-    }
+    },
+    
+
 };
 
 function sendJson(response, status, data) {
