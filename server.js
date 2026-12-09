@@ -52,10 +52,42 @@ const staticFiles = {
         file: "img/saint-laurent-chelsea.jpg",
         contentType: "image/jpeg"
     },
-        "/public/img/north-face-puffer.webp": {
+    "/public/img/north-face-puffer.webp": {
         file: "img/north-face-puffer.webp",
         contentType: "image/webp"
     },
+    "/public/img/ralph-lauren-chinos.webp": {
+        file: "img/ralph-lauren-chinos.webp",
+        contentType: "image/webp"
+    },
+    "/public/img/carhartt-wip-cargo.jpg": {
+        file: "img/carhartt-wip-cargo.jpg",
+        contentType: "image/jpg"
+    },
+    "/public/img/gucci-denim.webp": {
+        file: "img/gucci-denim.webp",
+        contentType: "image/webp"
+    },
+    "/public/img/prada-leather-pants.webp": {
+        file: "img/prada-leather-pants.webp",
+        contentType: "image/webp"
+    },
+    "/public/img/arc-teryx-jacket.jpg": {
+        file: "img/arc-teryx-jacket.jpg",
+        contentType: "image/jpg"
+    },
+    "/public/img/levis-denim-jacket.webp": {
+        file: "img/levis-denim-jacket.webp",
+        contentType: "image/webp"
+    },
+    "/public/img/acne-studios-scarf.webp": {
+        file: "img/acne-studios-scarf.webp",
+        contentType: "image/webp"
+    },
+
+
+
+
 };
 
 function sendJson(response, status, data) {
