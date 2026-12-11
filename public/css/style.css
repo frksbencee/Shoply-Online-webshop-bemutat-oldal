@@ -554,6 +554,17 @@ img {
     min-height: 22px;
 }
 
+.detail-add-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.product-quantity {
+    width: 78px;
+}
+
 .cart-item {
     display: flex;
     align-items: center;
@@ -685,6 +696,51 @@ img {
     padding: 22px 0;
     border-top: 1px solid #34322e;
     font-size: 13px;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd7cc;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.quantity-control button {
+    width: 34px;
+    height: 38px;
+    border: none;
+    background: white;
+    font-size: 17px;
+}
+
+.quantity-control button:hover:not(:disabled) {
+    background: var(--beige);
+}
+
+.quantity-control button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.quantity-control .quantity-input {
+    width: 48px;
+    height: 38px;
+    border: none;
+    border-left: 1px solid #ddd7cc;
+    border-right: 1px solid #ddd7cc;
+    border-radius: 0;
+    text-align: center;
+    padding: 4px;
+}
+
+.summary-shipping {
+    margin-top: 14px;
+    padding: 10px 12px;
+    background: var(--beige);
+    border-radius: 3px;
+    font-size: 13px;
+    color: var(--gray);
 }
 
 @media (max-width: 991px) {

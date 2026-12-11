@@ -86,7 +86,7 @@
         "brand": "Ralph Lauren",
         "category": "Nadrág",
         "price": 44990,
-        "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=700",
+        "image": "/public/img/ralph-lauren-chinos.webp",
         "description": "Időtálló chino nadrág elegáns részletekkel.",
         "sizes": [
             "S",
@@ -102,7 +102,7 @@
         "brand": "Carhartt WIP",
         "category": "Nadrág",
         "price": 49990,
-        "image": "https://images.unsplash.com/photo-1517438476312-10d79c077509?w=700",
+        "image": "public/img/carhartt-wip-cargo.jpg",
         "description": "Modern cargo nadrág praktikus zsebekkel.",
         "sizes": [
             "XS",
@@ -355,7 +355,7 @@
         "brand": "Levi's",
         "category": "Kabát",
         "price": 59990,
-        "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=700",
+        "image": "/public/img/levis-denim-jacket.webp",
         "description": "Klasszikus farmerdzseki mindennapi viseletre.",
         "sizes": [
             "XS",
@@ -372,7 +372,7 @@
         "brand": "Arc'teryx",
         "category": "Kabát",
         "price": 249990,
-        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700",
+        "image": "/public/img/arc-teryx-jacket.jpg",
         "description": "Technikai stílusú prémium outdoor kabát.",
         "sizes": [
             "S",
@@ -464,7 +464,7 @@
         "brand": "Acne Studios",
         "category": "Kiegészítő",
         "price": 89990,
-        "image": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=700",
+        "image": "/public/img/acne-studios-scarf.webp",
         "description": "Puha, prémium sál modern megjelenéssel.",
         "sizes": [
             "One Size"
@@ -487,4 +487,5 @@
             "110"
         ]
     }
+    
 ]

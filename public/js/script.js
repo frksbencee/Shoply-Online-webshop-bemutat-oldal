@@ -7,11 +7,24 @@ function showMessage(box, message) {
 }
 
 function getCart() {
-    let cart = localStorage.getItem("cart");
-    if (cart === null) {
+    try {
+        let cart = JSON.parse(localStorage.getItem("cart") || "[]");
+        if (!Array.isArray(cart)) return [];
+
+        return cart
+            .filter(item => item && item.id && item.name && item.size)
+            .map(item => ({
+                id: Number(item.id),
+                name: String(item.name),
+                brand: String(item.brand || ""),
+                price: Number(item.price) || 0,
+                image: String(item.image || ""),
+                size: String(item.size),
+                quantity: Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1))
+            }));
+    } catch (error) {
         return [];
     }
-    return JSON.parse(cart);
 }
 
 function saveCart(cart) {
@@ -19,18 +32,16 @@ function saveCart(cart) {
     updateCartCount();
 }
 
-function addToCart(product, size) {
+function addToCart(product, size, amount = 1) {
+    if (!product || !size) return;
+
     let cart = getCart();
-    let found = false;
+    let quantity = Math.max(1, Math.min(99, parseInt(amount, 10) || 1));
 
-    for (let i = 0; i < cart.length; i++) {
-        if (cart[i].id === product.id && cart[i].size === size) {
-            cart[i].quantity++;
-            found = true;
-        }
-    }
-
-    if (!found) {
+    let found = cart.find(item => item.id === product.id && item.size === size);
+    if (found) {
+        found.quantity = Math.min(99, found.quantity + quantity);
+    } else {
         cart.push({
             id: product.id,
             name: product.name,
@@ -38,7 +49,7 @@ function addToCart(product, size) {
             price: product.price,
             image: product.image,
             size: size,
-            quantity: 1
+            quantity: quantity
         });
     }
 
@@ -47,13 +58,10 @@ function addToCart(product, size) {
 
 function updateCartCount() {
     let cart = getCart();
-    let count = 0;
+    let count = cart.reduce((sum, item) => sum + item.quantity, 0);
 
-    for (let i = 0; i < cart.length; i++) {
-        count += cart[i].quantity;
-    }
-
-    document.getElementById("cart-count").textContent = count;
+    let cartCount = document.getElementById("cart-count");
+    if (cartCount) cartCount.textContent = count;
 }
 
 function createCard(product) {
