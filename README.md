@@ -89,9 +89,11 @@ Utána a böngészőben nyisd meg: http://127.0.0.1:3000
 
 A projektet két fő készítette.
 
-1. csapattag – Frontend és design: Figma tervek, HTML oldalak, CSS és Bootstrap, reszponzív megjelenés.
+Farkas Bence és Ádók Patrik:
 
-2. csapattag – Backend és JavaScript: Node.js szerver, JSON adatok, API végpontok, keresés, szűrés, rendezés, kosár.
+1. – Frontend és design: Figma tervek, HTML oldalak, CSS és Bootstrap, reszponzív megjelenés.
+
+2. – Backend és JavaScript: Node.js szerver, JSON adatok, API végpontok, keresés, szűrés, rendezés, kosár.
 
 A tesztelést, a GitHubot és a prezentációt közösen csináltuk.
 
