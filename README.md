@@ -99,4 +99,4 @@ A tesztelést, a GitHubot és a prezentációt közösen csináltuk.
 
 ## Határidő
 
-Bemutató: 2026. december 16–19.
+Bemutató: 2026. december 16.
