@@ -9,3 +9,4 @@
 - 2026-12-16 08:45:49 | Új ötlet felvezetése (#8)
 - 2026-12-16 08:45:49 | Lista rendezése (#9)
 - 2026-12-16 08:45:49 | Teendők frissítése (#10)
+- 2026-12-16 08:45:50 | Kisebb módosítások (#11)
