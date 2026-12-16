@@ -22,3 +22,4 @@
 - 2026-12-16 08:45:52 | Példa hozzáadása (#21)
 - 2026-12-16 08:45:52 | Jegyzet hozzáadása (#22)
 - 2026-12-16 08:45:53 | Lista rendezése (#23)
+- 2026-12-16 08:45:53 | Munka folytatása (#24)
