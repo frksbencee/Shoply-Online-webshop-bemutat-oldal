@@ -118,7 +118,7 @@
         "brand": "Prada",
         "category": "Nadrág",
         "price": 459990,
-        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700",
+        "image": "public/img/prada-leather-pants.webp",
         "description": "Különleges designer ihletésű bőrnadrág.",
         "sizes": [
             "XS",
