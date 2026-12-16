@@ -25,3 +25,4 @@
 - 2026-12-16 08:45:53 | Munka folytatása (#24)
 - 2026-12-16 08:45:53 | Dokumentáció frissítése (#25)
 - 2026-12-16 08:45:54 | Szöveg pontosítása (#26)
+- 2026-12-16 08:45:54 | Lista rendezése (#27)
