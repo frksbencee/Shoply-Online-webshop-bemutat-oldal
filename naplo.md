@@ -11,3 +11,4 @@
 - 2026-12-16 08:45:49 | Teendők frissítése (#10)
 - 2026-12-16 08:45:50 | Kisebb módosítások (#11)
 - 2026-12-16 08:45:50 | Tisztítás és rendrakás (#12)
+- 2026-12-16 08:45:50 | Lista rendezése (#13)
