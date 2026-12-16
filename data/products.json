@@ -502,6 +502,18 @@
             "L",
             "XL"
         ]
+    },
+    {
+        "id": 32,
+        "name": "Lacoste Silver Bracelet",
+        "brand": "Lacoste",
+        "category": "Kiegészítő",
+        "price": 31990,
+        "image": "/public/img/lacoste karkoto.jpg",
+        "description": "Ezüst karkötő stílusos megjelenéshez",
+        "sizes": [
+            "One Size"
+        ]
     }
     
 ]
