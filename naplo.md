@@ -13,3 +13,4 @@
 - 2026-12-16 08:45:50 | Tisztítás és rendrakás (#12)
 - 2026-12-16 08:45:50 | Lista rendezése (#13)
 - 2026-12-16 08:45:50 | Munka folytatása (#14)
+- 2026-12-16 08:45:51 | Magyarázat kiegészítése (#15)
