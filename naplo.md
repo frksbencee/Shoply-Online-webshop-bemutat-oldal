@@ -20,3 +20,4 @@
 - 2026-12-16 08:45:52 | Lista rendezése (#19)
 - 2026-12-16 08:45:52 | Szöveg pontosítása (#20)
 - 2026-12-16 08:45:52 | Példa hozzáadása (#21)
+- 2026-12-16 08:45:52 | Jegyzet hozzáadása (#22)
