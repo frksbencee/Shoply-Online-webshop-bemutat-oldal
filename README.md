@@ -1,170 +1,100 @@
+# Shoply – Online Webshop
 
-# 🛍️ Shoply – Online Webshop
+## A projektről
 
-## 📌 A projektről
+A Shoply egy webáruház, ahol a felhasználók termékeket böngészhetnek, kereshetnek, szűrhetnek és rendezhetnek. A kiválasztott termékeket kosárba tehetik, ahol látják a termékek összesített árát.
 
-A **Shoply** egy modern, reszponzív webáruház, amelyben a felhasználók különböző termékeket böngészhetnek, kereshetnek, szűrhetnek és rendezhetnek. A kiválasztott termékeket egy virtuális kosárba helyezhetik, ahol megtekinthetik a termékek összesített árát.
+A projekt iskolai IKT projektmunka keretében készült.
 
-A projekt egy iskolai IKT projektmunka keretében készül. Célunk egy esztétikus, könnyen használható és minden eszközön megfelelően működő weboldal létrehozása.
+## Funkciók
 
-## 🎯 A projekt célja
+- Termékek megjelenítése kártyákon
+- Keresés név vagy márka alapján
+- Szűrés kategória szerint
+- Rendezés ár vagy név szerint
+- Termék részletes oldala, méretválasztással
+- Kosár: mennyiség módosítása, törlés, végösszeg
+- Reszponzív megjelenés telefonon, tableten és számítógépen
 
-Egy olyan webáruház elkészítése, amely bemutatja a frontend és backend fejlesztés alapjait, különös tekintettel a JavaScript és a Node.js használatára.
+## Felhasznált technológiák
 
-## ✨ Tervezett funkciók
+- HTML – az oldalak szerkezete
+- CSS és Bootstrap – megjelenés és reszponzív elrendezés
+- JavaScript – a frontend működése
+- Node.js – a backend szerver (http modul)
+- JSON – a termékadatok tárolása
+- Figma – drótváz és design tervek
+- Trello – feladatok kezelése
+- Git és GitHub – verziókezelés
 
-- Termékek megjelenítése kártyákon.
-- Termékek keresése név alapján.
-- Termékek szűrése kategóriák szerint.
-- Termékek rendezése ár alapján.
-- Termékek részletes adatainak megtekintése.
-- Termékek kosárba helyezése.
-- Kosár tartalmának megtekintése.
-- Termékek mennyiségének módosítása és eltávolítása.
-- Kosár végösszegének automatikus kiszámítása.
-- Reszponzív megjelenés mobiltelefonon, tableten és számítógépen.
-
-## 🛠️ Felhasznált technológiák
-
-| Technológia | Felhasználás |
-|---|---|
-| HTML | Az oldalak szerkezete |
-| CSS | Egyedi megjelenés |
-| Bootstrap | Reszponzív elrendezés és komponensek |
-| JavaScript | Frontend működés és interaktivitás |
-| Node.js | Backend szerver |
-| Express.js | API végpontok kezelése |
-| JSON | Termékadatok tárolása |
-| Figma | Drótvázak és design tervek |
-| Trello | Feladatok kezelése |
-| Git és GitHub | Verziókezelés és közös munka |
-
-## ⚙️ A projekt működése
-
-A weboldal frontend és backend részből áll.
+## Hogyan működik?
 
 ### Frontend
 
-- Megjeleníti a termékeket.
-- Kezeli a keresést, szűrést és rendezést.
-- JavaScript segítségével kommunikál a szerverrel.
-- Kezeli a kosár tartalmát és kiszámítja a végösszeget.
+- A JavaScript fetch-csel lekéri a termékeket a szervertől, és kártyákként megjeleníti őket.
+- A kosár tartalmát a böngésző localStorage-ában tároljuk.
 
 ### Backend
 
-- Node.js és Express.js segítségével működik.
-- JSON fájlból szolgáltatja a termékadatokat.
-- GET kéréseket fogad.
-- Elvégzi a termékek keresését, szűrését és rendezését.
-- JSON formátumban küldi vissza az adatokat a frontendnek.
+- A `server.js` egy Node.js szerver, ami a `public` mappából kiszolgálja az oldalakat.
+- A termékeket a `data/products.json` fájlból olvassa be.
+- Csak GET kéréseket fogad.
+- A keresést, szűrést és rendezést a szerver végzi, és JSON-ban küldi vissza az eredményt.
 
-## 📁 Projektstruktúra
+## Mappaszerkezet
 
 ```text
 Shoply/
-│
+├── data/
+│   └── products.json
 ├── public/
 │   ├── index.html
 │   ├── products.html
 │   ├── product.html
 │   ├── cart.html
-│   │
 │   ├── css/
 │   │   └── style.css
-│   │
 │   ├── js/
 │   │   ├── script.js
+│   │   ├── home.js
 │   │   ├── products.js
+│   │   ├── product.js
 │   │   └── cart.js
-│   │
-│   └── images/
-│
-├── data/
-│   └── products.json
-│
+│   └── img/
 ├── server.js
-├── package.json
-├── package-lock.json
 └── README.md
 ```
 
-## 🚀 Telepítés és indítás
+## Indítás
 
-### 1. Repository letöltése
-
-```bash
-git clone [REPOSITORY_URL]
-```
-
-### 2. Projektmappa megnyitása
-
-```bash
-cd Shoply
-```
-
-### 3. Szükséges csomagok telepítése
-
-```bash
-npm install
-```
-
-### 4. A szerver elindítása
+A projekt mappájában nyiss egy terminált, és írd be:
 
 ```bash
 node server.js
 ```
 
-Ezután a weboldal a szerver által megadott címen lesz elérhető a böngészőben.
+Utána a böngészőben nyisd meg: http://127.0.0.1:3000
 
-## 🔌 API végpontok
+## API végpontok
 
-A backend GET kérésekkel szolgáltatja az adatokat.
+- `GET /api/products` – összes termék
+- `GET /api/products?category=Cipő` – szűrés kategóriára
+- `GET /api/products?search=nike` – keresés
+- `GET /api/products?sort=price-asc` – ár szerint növekvő (`price-desc`: csökkenő, `name-asc`: név szerint)
+- `GET /api/products?limit=4` – csak az első 4 termék
+- `GET /api/product?id=1` – egy termék
+- `GET /api/categories` – a kategóriák listája
 
-| Végpont | Leírás |
-|---|---|
-| `GET /api/products` | Összes termék lekérése |
-| `GET /api/products?category=...` | Termékek szűrése kategória szerint |
-| `GET /api/products?sort=price-asc` | Rendezés növekvő ár szerint |
-| `GET /api/products?sort=price-desc` | Rendezés csökkenő ár szerint |
-| `GET /api/products?search=...` | Termékek keresése név alapján |
+## Feladatmegosztás
 
-## 👥 Csapatmunka és feladatmegosztás
+A projektet két fő készítette.
 
-A projektet két fő készíti.
+1. csapattag – Frontend és design: Figma tervek, HTML oldalak, CSS és Bootstrap, reszponzív megjelenés.
 
-### 1. csapattag – Frontend és design
+2. csapattag – Backend és JavaScript: Node.js szerver, JSON adatok, API végpontok, keresés, szűrés, rendezés, kosár.
 
-- Figma drótvázak és design tervek készítése.
-- HTML oldalak kialakítása.
-- CSS és Bootstrap használata.
-- Reszponzív megjelenés elkészítése.
-- Termékek vizuális megjelenítése.
+A tesztelést, a GitHubot és a prezentációt közösen csináltuk.
 
-### 2. csapattag – Backend és JavaScript
+## Határidő
 
-- Node.js és Express szerver elkészítése.
-- JSON termékadatok kezelése.
-- GET API végpontok létrehozása.
-- Keresés, szűrés és rendezés megvalósítása.
-- Kosár működésének programozása.
-
-A tesztelést, a GitHub kezelését és a prezentáció elkészítését közösen végezzük.
-
-## 📱 Reszponzivitás
-
-A Shoply célja, hogy minden eszközön megfelelően működjön:
-
-- Mobiltelefonok
-- Tabletek
-- Laptopok
-- Asztali számítógépek
-
-A reszponzív kialakítást Bootstrap és egyedi CSS segítségével valósítjuk meg.
-
-## 📅 Projekt határideje
-
-**Bemutató: 2026. december 16. - december 19.**
-
-## 📚 Projektmunka
-
-Ez a projekt iskolai IKT projektmunka keretében készül, oktatási céllal.
+Bemutató: 2026. december 16–19.

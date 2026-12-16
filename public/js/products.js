@@ -5,9 +5,7 @@ let sortSelect = document.getElementById("sort");
 let resultInfo = document.getElementById("result-info");
 
 function loadProducts() {
-    let url = "/api/products?search=" + encodeURIComponent(searchInput.value)
-        + "&category=" + encodeURIComponent(categorySelect.value)
-        + "&sort=" + sortSelect.value;
+    let url = "/api/products?search=" + searchInput.value + "&category=" + categorySelect.value + "&sort=" + sortSelect.value;
 
     fetch(url)
         .then(response => response.json())
@@ -43,8 +41,9 @@ fetch("/api/categories")
             categorySelect.innerHTML += `<option value="${categories[i]}">${categories[i]}</option>`;
         }
 
+        // ha a főoldalról egy kategóriára kattintottak, azt választjuk ki
         let fromUrl = new URLSearchParams(window.location.search).get("category");
-        if (fromUrl !== null) {
+        if (fromUrl != null) {
             categorySelect.value = fromUrl;
         }
 
@@ -52,4 +51,4 @@ fetch("/api/categories")
     })
     .catch(error => {
         loadProducts();
-    });
+    });

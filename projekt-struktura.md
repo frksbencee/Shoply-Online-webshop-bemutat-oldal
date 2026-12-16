@@ -9,8 +9,6 @@ A projekt HTML, CSS, JavaScript és Node.js technológiákkal készült.
 ## 2. Projektstruktúra
 
 - `server.js` – A webszerver működéséért felelős.
-- `package.json` – A projekt beállításait tartalmazza.
-- `package-lock.json` – A függőségek verzióit rögzíti.
 
 ### `data` mappa
 
@@ -29,11 +27,11 @@ A böngésző számára elérhető fájlokat tartalmazza.
 
 ### `css` mappa
 
-- `style.css` – A weboldal megjelenéséért felel. Itt találhatók a színek, betűtípusok, elrendezések, animációk és reszponzív beállítások.
+- `style.css` – A weboldal megjelenéséért felel. Itt vannak a színek, betűméretek és az elrendezés. A reszponzív részt főleg a Bootstrap osztályai oldják meg.
 
 ### `js` mappa
 
-A JavaScript-fájlok a webshop működését biztosítják.
+A webshop működése JavaScriptben.
 
 - `script.js` – Általános JavaScript-funkciók.
 - `home.js` – A kezdőlap működéséhez kapcsolódó funkciók.
@@ -47,11 +45,9 @@ A projekt Node.js alapú HTTP-szervert használ.
 
 ### API-végpontok
 
-| API-végpont | Feladat |
-|---|---|
-| `/api/products` | Összes termék lekérése |
-| `/api/product?id=1` | Egy termék lekérése azonosító alapján |
-| `/api/categories` | Termékkategóriák lekérése |
+- `/api/products` – összes termék lekérése
+- `/api/product?id=1` – egy termék lekérése azonosító alapján
+- `/api/categories` – termékkategóriák lekérése
 
 ### Az API funkciói
 
@@ -70,3 +66,6 @@ A szerver elindítása:
 
 ```bash
 node server.js
+```
+
+Utána a böngészőben: http://127.0.0.1:3000

@@ -1,3 +1,4 @@
+
 function formatPrice(price) {
     return price.toLocaleString("hu-HU") + " Ft";
 }
@@ -6,25 +7,24 @@ function showMessage(box, message) {
     box.innerHTML = `<div class="col-12"><div class="notice">${message}</div></div>`;
 }
 
-function getCart() {
-    try {
-        let cart = JSON.parse(localStorage.getItem("cart") || "[]");
-        if (!Array.isArray(cart)) return [];
-
-        return cart
-            .filter(item => item && item.id && item.name && item.size)
-            .map(item => ({
-                id: Number(item.id),
-                name: String(item.name),
-                brand: String(item.brand || ""),
-                price: Number(item.price) || 0,
-                image: String(item.image || ""),
-                size: String(item.size),
-                quantity: Math.max(1, Math.min(99, parseInt(item.quantity, 10) || 1))
-            }));
-    } catch (error) {
-        return [];
+// a mennyiség mindig 1 és 99 között legyen
+function checkQuantity(value) {
+    let number = parseInt(value);
+    if (isNaN(number) || number < 1) {
+        number = 1;
     }
+    if (number > 99) {
+        number = 99;
+    }
+    return number;
+}
+
+function getCart() {
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    if (cart == null) {
+        cart = [];
+    }
+    return cart;
 }
 
 function saveCart(cart) {
@@ -32,15 +32,20 @@ function saveCart(cart) {
     updateCartCount();
 }
 
-function addToCart(product, size, amount = 1) {
-    if (!product || !size) return;
-
+function addToCart(product, size, amount) {
     let cart = getCart();
-    let quantity = Math.max(1, Math.min(99, parseInt(amount, 10) || 1));
+    let quantity = checkQuantity(amount);
 
-    let found = cart.find(item => item.id === product.id && item.size === size);
-    if (found) {
-        found.quantity = Math.min(99, found.quantity + quantity);
+    // ha már benne van ugyanaz a termék ugyanabban a méretben, csak a darabszám nő
+    let found = null;
+    for (let i = 0; i < cart.length; i++) {
+        if (cart[i].id == product.id && cart[i].size == size) {
+            found = cart[i];
+        }
+    }
+
+    if (found != null) {
+        found.quantity = checkQuantity(found.quantity + quantity);
     } else {
         cart.push({
             id: product.id,
@@ -58,10 +63,15 @@ function addToCart(product, size, amount = 1) {
 
 function updateCartCount() {
     let cart = getCart();
-    let count = cart.reduce((sum, item) => sum + item.quantity, 0);
+    let count = 0;
+    for (let i = 0; i < cart.length; i++) {
+        count += cart[i].quantity;
+    }
 
     let cartCount = document.getElementById("cart-count");
-    if (cartCount) cartCount.textContent = count;
+    if (cartCount) {
+        cartCount.textContent = count;
+    }
 }
 
 function createCard(product) {
