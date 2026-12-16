@@ -15,3 +15,4 @@
 - 2026-12-16 08:45:50 | Munka folytatása (#14)
 - 2026-12-16 08:45:51 | Magyarázat kiegészítése (#15)
 - 2026-12-16 08:45:51 | Leírás átdolgozása (#16)
+- 2026-12-16 08:45:51 | Naplóbejegyzés hozzáadása (#17)
