@@ -17,3 +17,4 @@
 - 2026-12-16 08:45:51 | Leírás átdolgozása (#16)
 - 2026-12-16 08:45:51 | Naplóbejegyzés hozzáadása (#17)
 - 2026-12-16 08:45:51 | Állapot rögzítése (#18)
+- 2026-12-16 08:45:52 | Lista rendezése (#19)
