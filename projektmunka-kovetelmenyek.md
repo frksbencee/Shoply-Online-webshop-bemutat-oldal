@@ -31,7 +31,7 @@ IKT projektmunka, minden csapat saját témakörben valósítja meg a követelm�
 ### Kötelező elvárások
 
 - Drótváz
-- Designe tervek
+- Design tervek
 - Feladatmegosztás
 - Git vezetése
 - Legalább 3 HTML oldal
