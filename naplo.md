@@ -8,3 +8,4 @@
 - 2026-12-16 08:45:48 | Leírás átdolgozása (#7)
 - 2026-12-16 08:45:49 | Új ötlet felvezetése (#8)
 - 2026-12-16 08:45:49 | Lista rendezése (#9)
+- 2026-12-16 08:45:49 | Teendők frissítése (#10)
