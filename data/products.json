@@ -486,6 +486,22 @@
             "105",
             "110"
         ]
+    },
+    {
+        "id": 31,
+        "name": "Columbia Puffer",
+        "brand": "Columbia",
+        "category": "Kabát",
+        "price": 119990,
+        "image": "/public/img/columbia-kabat.webp",
+        "description": "Fekete színű, hideg időkre tökéletes választás",
+        "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+        ]
     }
     
 ]
